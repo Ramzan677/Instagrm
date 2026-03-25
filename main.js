@@ -53,7 +53,7 @@ export default {
           JSON.stringify({
             status: 'success',
             developer: 'Ramzan Ahsan',
-            credit: 'Afzaal Ansari',
+            credit: 'Ramzan Ahsan',
             data: {
               video: videoUrl,
               thumbnail: thumbUrl
